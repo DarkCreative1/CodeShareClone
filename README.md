@@ -1,4 +1,4 @@
-# CodeShareClone
+**# CodeShareClone
 
 **Gerçek zamanlı kod paylaşım uygulaması.** ASP.NET Core MVC + SignalR + SQLite ile yazılmıştır. Aynı bağlantı linkini açan birden çok kişi, kodu canlı olarak senkronize eder; yazdığınız içerik anında diğerlerinde görünür ve veritabanına kaydedilir.
 
@@ -32,7 +32,7 @@
 ## 📋 Gereksinimler
 
 - **[.NET SDK 6.0](https://dotnet.microsoft.com/download/dotnet/6.0)** (proje `net6.0` hedefler — 8.0 değil)
-- EF Core araçları (veritabanı güncellemesi için): `dotnet tool install --global dotnet-ef`
+- EF Core araçları (veritabanı güncellemesi için): `dotnet tool install --global dotnet-ef --version "6.*"`
 
 > Makinenizde .NET SDK yoksa [buradan indirin](https://dotnet.microsoft.com/download/dotnet/6.0). Sürü kontrolü: `dotnet --version`.
 
@@ -42,7 +42,7 @@
 
 ```bash
 # 1. Repoyu klonla
-git clone https://github.com/<kullanici-adin>/CodeShareClone.git
+git clone https://github.com/DarkCreative1/CodeShareClone.git
 cd CodeShareClone
 
 # 2. Bağımlılıkları geri yükle
@@ -117,7 +117,7 @@ Kullanıcı yaz → throttledBroadcast (60ms) → diğer oda üyelerine anlık g
 | Sorun | Çözüm |
 |-------|-------|
 | `No .NET SDKs were found` | [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0) yüklü değil. |
-| `dotnet ef` komutu yok | `dotnet tool install --global dotnet-ef` |
+| `dotnet ef` komutu yok | `dotnet tool install --global dotnet-ef --version "6.*"` |
 | HTTPS sertifikası hatası | `dotnet dev-certs https --trust` |
 | SignalR bağlanmıyor | Tarayıcı konsolunu aç; CDN erişimini kontrol et. |
 | Veritabanı sıfırlansın | `codes.db` dosyasını sil, `dotnet ef database update` yeniden çalıştır. |
@@ -133,3 +133,15 @@ MIT Lisansı altında dağıtılmaktadır. Detaylar için [LICENSE](./LICENSE) d
 ## 👤 Yazar
 
 **Dark Creative** — GitHub repository linki eklendiğinde burada görünür.
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to report bugs, suggest improvements, or submit pull requests.
+
+- [Report an issue](https://github.com/DarkCreative1/CodeShareClone/issues)
+- [Submit a pull request](https://github.com/DarkCreative1/CodeShareClone/pulls)
+
+Please provide clear descriptions and reproduction steps when reporting bugs.
+
+---
+**
