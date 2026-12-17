@@ -1,4 +1,4 @@
-**# CodeShareClone
+# CodeShareClone
 
 **Gerçek zamanlı kod paylaşım uygulaması.** ASP.NET Core MVC + SignalR + SQLite ile yazılmıştır. Aynı bağlantı linkini açan birden çok kişi, kodu canlı olarak senkronize eder; yazdığınız içerik anında diğerlerinde görünür ve veritabanına kaydedilir.
 
